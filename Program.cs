@@ -15,6 +15,7 @@ namespace Assignment_one
             Console.WriteLine();
             //The MM stands for Mackenzie McIntyre
            
+            Console.ForegroundColor = ConsoleColor.DarkYellow;
             Console.WriteLine("M   M     M   M");
             Console.WriteLine("MM MM     MM MM");
             Console.WriteLine("MM MM     MM MM");
@@ -22,6 +23,14 @@ namespace Assignment_one
             Console.WriteLine("M   M     M   M");
             Console.WriteLine("M   M     M   M");
             Console.WriteLine("M   M     M   M");
+            Console.WriteLine();
+            Console.ForegroundColor= ConsoleColor.Blue;
+            Console.WriteLine("Press ENTER");
+            Console.ReadLine();
+            Console.BackgroundColor = ConsoleColor.DarkRed;
+            Console.Clear();
+
+
 
 
 
